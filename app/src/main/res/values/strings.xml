@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">AutoMart</string>
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+
+    <string name="onb1_title">Find Your Perfect Ride</string>
+    <string name="onb1_desc">Browse hundreds of cars and bikes, all in one place.</string>
+    <string name="onb2_title">Compare With Confidence</string>
+    <string name="onb2_desc">Specs, condition, and photos — clearly organized for you.</string>
+    <string name="onb3_title">  Save And Buy Smarter</string>
+    <string name="onb3_desc">Add to cart, track prices, and check out when ready.</string>
+
+    <string name="signin_title">Sign In</string>
+    <string name="signup_title">Create Account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="no_account">No account?</string>
+    <string name="create_one">Create one</string>
+
+    <string name="home_title">Home</string>
+    <string name="search_hint">Search cars, bikes…</string>
+    <string name="popular">Recommended For You</string>
+    <string name="see_more">SeeMore</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Log out</string>
+
+    <string name="details">Details</string>
+    <string name="price">Price</string>
+    <string name="year">Year</string>
+    <string name="mileage">Mileage</string>
+    <string name="transmission">Transmission</string>
+    <string name="fuel">Fuel</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+
+    <string name="cart_title">Cart</string>
+    <string name="checkout">Checkout</string>
+    <string name="total">Total</string>
+</resources>

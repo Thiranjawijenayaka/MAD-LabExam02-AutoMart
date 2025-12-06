@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Top app bar (no children inside) -->
+
+    <!-- Scrollable content -->
+    <com.google.android.material.appbar.MaterialToolbar
+
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:backgroundTint="@color/primary"
+        android:title="@string/details"
+        android:titleTextColor="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:titleCentered="true"
+        android:background="@color/primary">
+
+        <ImageView
+            android:id="@+id/arrow02"
+            android:layout_width="75dp"
+            android:layout_height="match_parent"
+            android:background="@color/primary"
+            android:src="@drawable/arrow01"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <TextView
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:background="@color/primary"
+            android:padding="16dp"
+            android:text="@string/details"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:background="@color/primary"
+            android:src="@drawable/bell" />
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toTopOf="@id/bottomBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/imgCar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/details"
+                android:src="@drawable/_017_bmw_530e"/>
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="BMW 530e M-Sport-INDIVIDUAL 2017"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Rs. 37,900,000"
+                android:textColor="@color/accent"
+                android:textStyle="bold"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/specCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView android:text="Description" android:textStyle="bold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Brand : BMW"      android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Trim / Edition : M-Sport-INDIVIDUAL" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Model : 530e"      android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Year of Manufacture : 2017" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Condition : Used"  android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Transmission : Automatic" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Body type : Saloon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Fuel type : Petrol" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Engine capacity : 2,000 cc" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Mileage : 22,000 km" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
+
+                <Button
+                    android:id="@+id/btnAddToCart"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/add_to_cart"
+                    android:background="@drawable/bg_button_primary"
+                    android:textColor="@color/white"/>
+
+                <Space android:layout_width="12dp" android:layout_height="0dp"/>
+
+                <Button
+                    android:id="@+id/btnBuyNow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/buy_now"
+                    android:background="@drawable/bg_button_primary"
+                    android:textColor="@color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Fixed bottom bar -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:paddingHorizontal="20dp"
+        android:gravity="center"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView android:layout_width="50dp" android:layout_height="30dp" android:src="@drawable/home"/>
+        <Space android:layout_width="60dp" android:layout_height="wrap_content"/>
+        <ImageView android:layout_width="50dp" android:layout_height="30dp" android:src="@drawable/wishlist2"/>
+        <Space android:layout_width="60dp" android:layout_height="wrap_content"/>
+        <ImageView android:id="@+id/btnToCart" android:layout_width="50dp" android:layout_height="30dp" android:src="@drawable/cart"/>
+        <Space android:layout_width="60dp" android:layout_height="wrap_content"/>
+        <ImageView android:id="@+id/btnToProfile" android:layout_width="50dp" android:layout_height="30dp" android:src="@drawable/profile"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
